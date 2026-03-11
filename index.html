@@ -167,7 +167,7 @@
         <div class="hero-content">
             <p class="hero-date">02 e 03 DE MAIO DE 2026</p>
             <h1>4° Desafio Não Tem Garantia</h1>
-            <h2>1° Lote encerra em</h2>            
+            <h2>Lote 2 encerra em</h2>            
             
             <div id="countdown">
                 <div class="time-box"><span id="days">00</span><label>Dias</label></div>
@@ -220,44 +220,64 @@
             <a href="https://www.instagram.com/emporio.da.bike?igsh=MWk2MmF4MHc4ZHY3eg==" target="_blank" class="sponsor-box">
                 <img src="apo3.png" alt="Patrocinador 3">
             </a>
-            <a href="https://www.instagram.com/davi.casasprefabricadas?igsh=MTFmM2F1b2owMWZnOQ==" target="_blank" class="sponsor-box">
-                <img src="apo4.png" alt="Patrocinador 4">
+            <a href="https://www.instagram.com/emporio.da.bike?igsh=MWk2MmF4MHc4ZHY3eg==" target="_blank" class="sponsor-box">
+                <img src="apo4.png" alt="Patrocinador 3">
             </a>
+            <a href="https://www.instagram.com/rgslucarveiculos?igsh=MTlqZGVrenl1bzFhNw==" target="_blank" class="sponsor-box">
+                <img src="apo5.png" alt="Patrocinador 3">
+            </a>
+            <a href="https://www.instagram.com/materiaprimariograndesilvapaes?igsh=bmN6dDlibWF2Z29h" target="_blank" class="sponsor-box">
+                <img src="apo6.png" alt="Patrocinador 3">
+            </a>
+            <a href="https://www.instagram.com/ralpersonalizados?igsh=MXhiMG0xYWthY2xibA==" target="_blank" class="sponsor-box">
+                <img src="apo7.png" alt="Patrocinador 3">
+            </a>
+            <a href="https://www.instagram.com/gigalanchesquinta?igsh=eGQxaWY2enJpczM0" target="_blank" class="sponsor-box">
+                <img src="apo8.png" alt="Patrocinador 3">
+            </a>
+            <a href="https://www.instagram.com/lya.marchetotti?igsh=ZXR3YXdianB0dnJ0" target="_blank" class="sponsor-box">
+                <img src="apo9.png" alt="Patrocinador 3">
+            </a>            
         </div>
         <div style="text-align: center;"><button class="btn btn-primary" onclick="openModal('modalSponsor')">Seja um Apoiador</button></div>
     </section>
 
     <section id="inscricao">
         <h2 class="section-title">Inscrições Abertas</h2>
+        <div style="text-align:center; margin-bottom:30px;">
+<a href="regulamentogntg.pdf" class="btn btn-primary" download>
+<i class="fa-solid fa-file-pdf"></i> Regulamento Oficial
+</a>
+</div>
         <div class="cards-container">
             <div class="ticket-card">
                 <div class="ticket-header"><h3>Night Run</h3><p>Corrida/Caminhada</p></div>
                 <div class="ticket-body">
-                    <span class="lote-badge">1º LOTE ATIVO - 01/01 a 15/02</span>
-                    <div class="price">R$ 65,00</div>
+                    <span class="lote-badge">2º LOTE ATIVO - 16/02 a 15/03</span>
+                    <div class="price">R$ 75,00</div>
                     <p>Caminhada 3km<br>Corrida 5 e 10km</p>
                 </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Night Run', '65,00')">Inscrever-se</button></div>
+                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Night Run', '75,00')">Inscrever-se</button></div>
             </div>
 
             <div class="ticket-card">
                  <div class="ticket-header"><h3>MTB Day</h3><p>Bike</p></div>
                 <div class="ticket-body">
-                    <span class="lote-badge">1º LOTE ATIVO - 01/01 a 15/02</span>
-                    <div class="price">R$ 75,00</div>
+                    <span class="lote-badge">2º LOTE ATIVO - 16/02 a 15/03</span>
+                    <div class="price">R$ 85,00</div>
                     <p>Passeio ou Competição</p>
                 </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('MTB Day', '75,00')">Inscrever-se</button></div>
+                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('MTB Day', '85,00')">Inscrever-se</button></div>
             </div>
 
             <div class="ticket-card">
                 <div class="ticket-header"><h3>Dupla Prova</h3><p>Corrida e Pedal</p></div>
                  <div class="ticket-body">
-                    <span class="lote-badge">1º LOTE ATIVO - 01/01 a 15/02</span>
-                    <div class="price">R$ 140,00</div>
+                    <span class="lote-badge">2º LOTE ATIVO - 16/01 a 15/03</span>
+                    <div class="price">R$ 150,00</div>
                     <p>Combo Sábado + Domingo</p>
                 </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Dupla Prova', '140,00')">Inscrever-se</button></div>
+                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Dupla Prova', '150,00')">Inscrever-se</button></div>
             </div>
 
             <div class="ticket-card">
@@ -353,7 +373,7 @@
         }, 5000);
 
         // LOGICA DO CRONOMETRO
-        const target = new Date("Feb 15, 2026 23:59:59").getTime();
+        const target = new Date("Mar 15, 2026 23:59:59").getTime();
         setInterval(() => {
             const now = new Date().getTime();
             const d = target - now;
